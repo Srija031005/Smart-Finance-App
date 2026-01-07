@@ -1,0 +1,55 @@
+### ➕ Add Expense (POST)
+POST http://localhost:5000/api/expenses
+Content-Type: application/json
+
+{
+  "title": "Lunch",
+  "amount": 120,
+  "category": "Food"
+}
+
+###
+
+### ➕ Add another Expense (POST)
+POST http://localhost:5000/api/expenses
+Content-Type: application/json
+
+{
+  "title": "Bus Ticket",
+  "amount": 50,
+  "category": "Travel"
+}
+
+###
+
+### 📄 Get All Expenses (GET)
+GET http://localhost:5000/api/expenses
+
+###
+
+### 💰 Get Total Expenses
+GET http://localhost:5000/api/expenses/total
+
+###
+
+### 📊 Get Category-wise Totals
+GET http://localhost:5000/api/expenses/category-totals
+
+###
+
+### 🗓️ Get Monthly Totals
+GET http://localhost:5000/api/expenses/monthly-totals
+### ✏️ Update Expense
+PUT http://localhost:5000/api/expenses/695d1566b708bab4076e9c30
+Content-Type: application/json
+
+{
+  "title": "Lunch with friends",
+  "amount": 150
+}
+
+###
+
+### ❌ Delete Expense
+DELETE http://localhost:5000/api/expenses/695d1695b708bab4076e9c32
+
